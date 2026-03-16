@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Horecio Dias — Resume</title>
+  <style>
+    body{font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;max-width:900px;margin:30px auto;color:#111;line-height:1.6;padding:20px;background:#fff;}
+    header{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #e6e6e6;padding-bottom:16px;margin-bottom:24px;}
+    h1{font-size:28px;margin:0 0 4px;font-weight:600;}
+    h2{font-size:20px;margin:24px 0 12px;font-weight:600;color:#1a1a1a;border-bottom:1px solid #e6e6e6;padding-bottom:4px;}
+    p.lead{margin:4px 0;color:#333;font-size:15px;}
+    .contact{font-size:14px;text-align:right;line-height:1.6;}
+    .section{margin-bottom:24px;}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
+    .skill{background:#f3f3f3;padding:6px 12px;border-radius:4px;font-size:13px;color:#333;}
+    .job{margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid #f0f0f0;}
+    .job:last-child{border-bottom:none;}
+    .job h3{margin:0 0 4px;font-size:16px;font-weight:600;color:#1a1a1a;}
+    .meta{color:#666;font-size:13px;margin-bottom:8px;font-style:italic;}
+    ul.clean{padding-left:20px;margin:8px 0;line-height:1.7;}
+    ul.clean li{margin-bottom:6px;}
+    footer{border-top:1px solid #eee;padding-top:12px;margin-top:24px;color:#666;font-size:13px;line-height:1.6;}
+    a{color:#2563eb;text-decoration:none;}
+    a:hover{text-decoration:underline;}
+    @media (max-width:600px){header{flex-direction:column;align-items:flex-start}.contact{text-align:left;margin-top:12px}}
+    @media print{body{background:#fff;padding:0;}header{border-bottom:2px solid #000;}h2{border-bottom:1px solid #000;}}
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Horecio Dias</h1>
+      <div>Software Engineer · Ruby · PHP · Vue.js · Ruby on Rails · Laravel</div>
+      <div class="lead">Palmas, Tocantins, Brazil</div>
+    </div>
+    <div class="contact">
+      <div>Mobile: +55 63 8431-7937</div>
+      <div>Email: <a href="mailto:horecio@gmail.com">horecio@gmail.com</a></div>
+      <div><a href="https://www.linkedin.com/in/horecio">linkedin.com/in/horecio</a></div>
+    </div>
+  </header>
+
+  <section class="section">
+    <h2>Summary</h2>
+    <p>Software Engineer with a Bachelor of Computer Science and over 9 years of experience transforming ideas into efficient digital solutions. Proven track record delivering full-stack web applications across public health, fintech, e-learning, and government sectors. Experienced in Ruby, PHP, JavaScript, HTML, and CSS using frameworks such as Ruby on Rails, Laravel and Vue.js. Skilled in designing and maintaining scalable back-end systems, test-driven development (RSpec, PHPUnit), CI/CD and AWS infrastructure. Strong proponent of clean architecture, SOLID principles and continuous improvement.</p>
+  </section>
+
+  <section class="section">
+    <h2>Highlights</h2>
+    <div class="skills">
+      <span class="skill">Ruby on Rails</span>
+      <span class="skill">PHP / Laravel</span>
+      <span class="skill">Vue.js</span>
+      <span class="skill">Bootstrap</span>
+      <span class="skill">RESTful APIs</span>
+      <span class="skill">PostgreSQL / MySQL</span>
+      <span class="skill">RSpec / TDD</span>
+      <span class="skill">AWS (EC2, RDS, S3, Lambda)</span>
+      <span class="skill">Sidekiq</span>
+      <span class="skill">CI/CD (GitHub Actions)</span>
+      <span class="skill">Monitoring: NewRelic / AppSignal</span>
+      <span class="skill">Docker</span>
+      <span class="skill">Software Architecture (C4, SOLID)</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Experience</h2>
+
+    <div class="job">
+      <h3>Senior Software Engineer — Lecupon / Alloyal</h3>
+      <div class="meta">July 2023 – July 2025 (Remote, Minas Gerais, Brazil)</div>
+      <ul class="clean">
+        <li>Optimized RESTful APIs and PostgreSQL queries consumed by the Vue.js front-end, delivering faster response times and improved user experience across the benefits platform.</li>
+        <li>Built a referral system (MGM) using Ruby on Rails and Sidekiq, directly contributing to user base growth.</li>
+        <li>Delivered a lottery module compliant with Caixa Econômica Federal regulations, implementing a state machine for flow control and Sidekiq for asynchronous processing.</li>
+        <li>Managed AWS infrastructure (EC2, RDS, S3, Lambda) ensuring high availability and resilience of production services.</li>
+        <li>Integrated CleverTap via custom webhooks, enabling marketing automation and behavioral analytics across the platform.</li>
+        <li>Refactored legacy codebase using the C4 Model, improving system documentation, code organization, and long-term maintainability.</li>
+        <li>Set up monitoring with NewRelic and AppSignal, enabling proactive identification and resolution of performance bottlenecks.</li>
+        <li>Implemented CI/CD pipelines with GitHub Actions, reducing deployment friction and improving delivery reliability.</li>
+        <li>Applied TDD with RSpec for unit and integration tests, maintaining code quality across all delivered features.</li>
+        <li>Managed tasks and boards with Jira; actively participated in agile/Scrum ceremonies (dailies, planning, retrospectives), backlog refinement, Kanban, pair programming, and maintained technical decision documentation.</li>
+        <li>Configured development environment using Docker and Docker Compose.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Full Stack Engineer Senior — Jedis Tecnologia</h3>
+      <div class="meta">November 2022 – August 2023 (Remote). Outsourcing; allocated to client team at OM30.</div>
+      <ul class="clean">
+        <li>Upgraded Ruby on Rails from version 5 to 7, modernizing the SaudeSimples health platform and unlocking new framework capabilities.</li>
+        <li>Built Ruby on Rails APIs and background jobs with Sidekiq to power front-end reports and asynchronous data processing, improving application performance and reliability.</li>
+        <li>Delivered features for medicine storage and inventory management in SaudeSimples using Ruby on Rails, PostgreSQL and Vue.js, providing resources actively used by health units.</li>
+        <li>Visited UPAs (emergency care units) in São Paulo to gather on-the-ground requirements, directly shaping product decisions and feature priorities.</li>
+        <li>Developed modules for medical records, inventory, and municipality management; maintained code quality through RSpec tests, TDD, and code reviews.</li>
+        <li>Managed tasks and boards with Jira; worked with agile methodology using Microsoft Teams and Google Workspace.</li>
+        <li>Configured development environment using Docker.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Senior Full Stack Software Developer — Caiena</h3>
+      <div class="meta">June 2022 – October 2022 (Remote)</div>
+      <p><strong>Project: LMS (Learning Management System) – Itaú Cultural School</strong> — <a href="https://lms.itaucultural.org.br" target="_blank" rel="noopener">lms.itaucultural.org.br</a></p>
+      <ul class="clean">
+        <li>Developed and maintained a scalable LMS platform for Itaú Cultural using Ruby on Rails, Nuxt (Vue.js) and PostgreSQL, serving students and administrators through a unified system.</li>
+        <li>Built RESTful APIs consumed by both the Nuxt admin interface and the Vue.js 2 end-user client, enabling seamless integration across the platform.</li>
+        <li>Implemented CI/CD pipelines with GitHub Actions deploying to AWS EC2, reducing manual deployment effort and improving delivery consistency.</li>
+        <li>Configured AWS S3 for file storage and CloudFront as CDN, improving asset delivery performance for end users.</li>
+        <li>Set up Sentry for front-end and back-end error tracking and performance monitoring, enabling fast incident response.</li>
+        <li>Enforced code quality with Rubocop and RSpec-based test suites following TDD principles.</li>
+        <li>Collaborated with a multidisciplinary team via Jira and Scrum ceremonies; participated in code reviews and design discussions.</li>
+        <li>Configured development environment using Docker and Docker Compose.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Full Stack Software Developer — Palmas School of Public Health Foundation</h3>
+      <div class="meta">June 2020 – October 2021 (Remote)</div>
+      <ul class="clean">
+        <li>Delivered new features and maintained public health monolithic applications using Ruby on Rails and MySQL, with deployments to Ubuntu via Capistrano.</li>
+        <li>Built and maintained front-end views using HTML, Bootstrap, Vanilla JS and jQuery, improving usability for healthcare staff.</li>
+        <li>Provided technical guidance and mentored other developers, supporting team decisions and knowledge sharing.</li>
+        <li>Applied TDD and worked with HAML templates in Rails for consistent code quality.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Full Stack Software Developer Fullstack — SESA (State Health Secretary of Espírito Santo)</h3>
+      <div class="meta">March 2019 – October 2021 (Remote)</div>
+      <p>Contributed to <strong>e-SUS Vigilância em Saúde (VS)</strong>, a state-wide disease surveillance and mandatory notification platform covering all 78 municipalities of Espírito Santo, supporting conditions such as dengue, COVID-19, domestic violence, and leprosy.</p>
+      <ul class="clean">
+        <li>Developed and maintained mission-critical features for CID-based disease notification using Ruby on Rails and MySQL, following TDD principles.</li>
+        <li>Delivered georeferenced data collection features enabling faster epidemiological analysis and targeted public health interventions across the state.</li>
+        <li>Designed and optimized MySQL databases to handle high-volume structured epidemiological data.</li>
+        <li>Built interfaces for healthcare professionals using HTML, HAML, Vanilla CSS, JavaScript and jQuery.</li>
+        <li>Integrated New Relic for production monitoring and performance analysis, ensuring system stability during critical periods including COVID-19 response.</li>
+        <li>Collaborated with government teams and international partners including the Pan American Health Organization (PAHO / OPAS).</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Full Stack Software Developer — City Hall of Palmas</h3>
+      <div class="meta">December 2018 – August 2020 (On-site)</div>
+      <p><strong>E-PROC System</strong> — <a href="https://www.tjto.jus.br/eproc" target="_blank" rel="noopener">tjto.jus.br/eproc</a></p>
+      <ul class="clean">
+        <li>Developed modules and improvements for the E-PROC judicial process management system requested by the Municipal Attorney General of Palmas (PGM), using PHP, MySQL and Vanilla JS.</li>
+        <li>Delivered integration between E-PROC and the PRODATA system, enabling data exchange between the municipality's legal and administrative platforms.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Full Stack Software Developer — Palmas School of Public Health Foundation</h3>
+      <div class="meta">March 2016 – December 2018 (On-site)</div>
+      <ul class="clean">
+        <li>Built a Disease Notification System and Vaccination Campaign Control for the Municipal Health Network of Palmas using Ruby on Rails, MySQL and PostgreSQL — <a href="https://notificasus.palmas.to.gov.br/" target="_blank" rel="noopener">notificasus.palmas.to.gov.br</a></li>
+        <li>Developed a leprosy (hanseníase) monitoring module for the capital of Tocantins, enabling health teams to efficiently track patients over the mandatory 10-year follow-up period and monitor close relatives — directly supporting the municipal health network's compliance with epidemiological surveillance protocols.</li>
+        <li>Developed the Palmense Citizen Health Portal using PHP on Laravel, Vue.js and PostgreSQL, centralizing health services access for citizens.</li>
+        <li>Designed and delivered an Educational Management and Digital Certificate System using PHP on Laravel, Vue.js and PostgreSQL, replacing printed certificates with fully automated digital generation and distribution — significantly reducing operational costs and eliminating printing expenses — <a href="https://geduc.saude.palmas.to.gov.br/login" target="_blank" rel="noopener">geduc.saude.palmas.to.gov.br</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Education & Certifications</h2>
+    <p><strong>Bachelor of Computer Science</strong> — University of Gurupi (2010–2014)</p>
+    <ul class="clean">
+      <li>Certifications: Ruby on Rails 5.x, SOLID Principles, Software Architecture & Design, Vue JS course, Docker for Rails developers, and others.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <div><strong>Languages:</strong> Português (Native), English (Professional Working)</div>
+  </footer>
+</body>
+</html>
